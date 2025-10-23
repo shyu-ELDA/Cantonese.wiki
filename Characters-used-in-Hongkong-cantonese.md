@@ -1,3 +1,4 @@
+____ 
 # A
 |word|pinyin|meaning|
 |--|--|--|
@@ -7,6 +8,7 @@
 |拗|aau2|折弯|
 |詏|aau3|矛盾|
 
+____ 
 # B
 |word|pinyin|meaning|
 |--|--|--|
@@ -17,6 +19,7 @@
 |波|bo|球|
 |噃|bo3|语气助词，带有提醒或劝告嘅意味|
 
+____ 
 # C
 |word|pinyin|meaning|
 |--|--|--|
@@ -24,6 +27,7 @@
 |遲|chi|晚|
 |嘈|cou4|嘈吵|
 
+____ 
 # D
 |word|pinyin|meaning|
 |--|--|--|
@@ -42,6 +46,7 @@
 |定|din|還是/或|
 |度|do|那邊/裡|
 
+____ 
 # F
 |word|pinyin|meaning|
 |--|--|--|
@@ -51,6 +56,7 @@
 |瞓|fan|睡|
 |飛|fei|票|
 
+____ 
 # G
 |word|pinyin|meaning|
 |--|--|--|
@@ -74,6 +80,7 @@
 |估|gu|猜|
 |攰|gwui|累|
 
+____ 
 # H
 |word|pinyin|meaning|
 |--|--|--|
@@ -87,6 +94,7 @@
 |冚|ham6|全部|
 |開|hoi|習慣|
 
+____ 
 # J
 |word|pinyin|meaning|
 |--|--|--|
@@ -102,6 +110,7 @@
 |仲|jung|還|
 
 
+____ 
 # K 
 |word|pinyin|meaning|
 |--|--|--|
@@ -111,6 +120,7 @@
 |佢|keoi5|第三人称单数|
 |傾|kin|聊|
 
+____ 
 # L 
 |word|pinyin|meaning|
 |--|--|--|
@@ -127,6 +137,7 @@
 |囉|lo1|語氣助詞，表示應當得此結果|
 |咯|lo3|语气助词表示特定条件下理应如此|
 
+____ 
 # M 
 |word|pinyin|meaning|
 |--|--|--|
@@ -136,6 +147,7 @@
 |咩|me1|语气助词，表疑问|
 |冇（無）|mou5|無|
 
+____ 
 # N 
 |word|pinyin|meaning|
 |--|--|--|
@@ -146,11 +158,13 @@
 |悒|ngap1|內心憂鬱|
 |呢|ni1|此|
 
+____ 
 # O 
 |word|pinyin|meaning|
 |--|--|--|
 |屙|o|痛|
 
+____ 
 # P 
 |word|pinyin|meaning|
 |--|--|--|
@@ -159,6 +173,7 @@
 |舖|po|店|
 |仆街|puk1gaai1|不雅用語，表示不妙或咒罵|
 
+____ 
 # S 
 |word|pinyin|meaning|
 |--|--|--|
@@ -176,6 +191,7 @@
 |跣|sin|滑|
 |索|so|性感|
 
+____ 
 # T 
 |word|pinyin|meaning|
 |--|--|--|
@@ -187,6 +203,7 @@
 |堂|tong|課|
 |氹|tum|哄/逗|
 
+____ 
 # W
 |word|pinyin|meaning|
 |--|--|--|
@@ -194,12 +211,14 @@
 |揾|wan|找|
 |喎|wo3|語氣助詞|
 
+____ 
 # Y 
 |word|pinyin|meaning|
 |--|--|--|
 |一排|yatpai|一段時間|
 |依|yi|這|
 
+____ 
 # Z
 |word|pinyin|meaning|
 |--|--|--|
