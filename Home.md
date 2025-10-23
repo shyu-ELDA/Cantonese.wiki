@@ -137,6 +137,8 @@
 |咯|lo3|语气助词表示特定条件下理应如此|
 
 # M 
+|word|pinyin|meaning|
+|--|--|--|
 |唔|m4|否定|
 |乜|ma|什麼|
 |咪|mai5|勿|
@@ -146,27 +148,78 @@
 |冇（無）|mou5|無|
 
 # N 
+|word|pinyin|meaning|
+|--|--|--|
+|乸|naa2|雌性|
+|谂|nam2|思考|
+|嬲|nau1|嬲怒|
+|噏|ngap1|唸唸有詞噉講|
+|悒|ngap1|內心憂鬱|
+|呢|ni1|此|
 
 # O 
+|word|pinyin|meaning|
+|--|--|--|
+|屙|o|痛|
 
 # P 
-
-# Q 
-
-# R 
+|word|pinyin|meaning|
+|--|--|--|
+|平|pin|便宜|
+|撇|pit3|迅速离开|
+|舖|po|店|
+|仆街|puk1gaai1|不雅用語，表示不妙或咒罵|
 
 # S 
+|word|pinyin|meaning|
+|--|--|--|
+|卅|saa1|三十|
+|徙|saai|浪費|
+|晒|saai|完|
+|嘥|saai1|浪费|
+|曬|saai3|炫耀、展示|
+|閂|saan1|關閉|
+|闩|saan1|关闭|
+|使|sai|用|
+|細|sai|小|
+|卌|se36|四十|
+|錫|sek|疼|
+|筍|shun|好的/便宜的|
+|蝕|sik|賠|
+|跣|sin|滑|
+|索|so|性感|
 
 # T 
-
-# U
-
-# V
+|word|pinyin|meaning|
+|--|--|--|
+|嘆|taan|享受|
+|睇|tai|看|
+|𧨾|tam3|讨好|
+|唞|tau|休息|
+|添|tim|亦/都|
+|堂|tong|課|
+|氹|tum|哄/逗|
 
 # W
-
-# X 
+|word|pinyin|meaning|
+|--|--|--|
+|話|wa|說|
+|揾|wan|找|
+|㖞|wo3|语气助词|
+|喎|wo3|語氣助詞|
 
 # Y 
+|word|pinyin|meaning|
+|--|--|--|
+|一排|yatpai|一段時間|
+|依|yi|這|
 
 # Z
+|word|pinyin|meaning|
+|--|--|--|
+|揸|zaa1|手持|
+|咋|zaa3|語氣助詞，表示有限|
+|嗻|ze1|语气助词，表示不至于|
+|樽|zeon1|液體容器|
+|即|zik1|就係、當刻|
+|啜|zyut3|吻、吸|
