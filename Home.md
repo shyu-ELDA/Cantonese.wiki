@@ -1,1 +1,1 @@
-Welcome to the Cantonese wiki!
+Cantonese wiki
